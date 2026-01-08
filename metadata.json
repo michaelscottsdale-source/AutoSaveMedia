@@ -1,0 +1,8 @@
+{
+  "name": "MediaAutoSave Pro",
+  "description": "Enterprise-grade media automation powered by Google Gemini and Firebase. Automatically categorize and sync text message attachments to your private cloud storage.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
